@@ -1,9 +1,14 @@
-import { NgModule } from '@angular/core'
-import { Routes } from '@angular/router'
-import { NativeScriptRouterModule } from '@nativescript/angular'
+// src/app/app-routing.module.ts
+import { NgModule } from '@angular/core';
+import { Routes } from '@angular/router';
+import { NativeScriptRouterModule } from '@nativescript/angular';
 
 const routes: Routes = [
-  { path: '', redirectTo: '/home', pathMatch: 'full' },
+  {
+    path: '',
+    redirectTo: '/home',
+    pathMatch: 'full',
+  },
   {
     path: 'home',
     loadChildren: () => import('~/app/home/home.module').then((m) => m.HomeModule),
@@ -16,15 +21,12 @@ const routes: Routes = [
     path: 'search',
     loadChildren: () => import('~/app/search/search.module').then((m) => m.SearchModule),
   },
+  // Ruta de productos
   {
-    path: 'featured',
-    loadChildren: () => import('~/app/featured/featured.module').then((m) => m.FeaturedModule),
-  },
-  {
-    path: 'settings',
-    loadChildren: () => import('~/app/settings/settings.module').then((m) => m.SettingsModule),
-  },
-]
+    path: 'products',
+    loadChildren: () => import('~/app/features/products/products.module').then((m) => m.ProductsModule),
+  }
+];
 
 @NgModule({
   imports: [NativeScriptRouterModule.forRoot(routes)],

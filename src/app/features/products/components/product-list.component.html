@@ -1,0 +1,21 @@
+<!-- src/app/features/products/components/product-list.component.html-->
+<ActionBar title="Productos" class="action-bar"></ActionBar>
+
+<GridLayout>
+    <Label *ngIf="isLoading" text="Cargando productos..." class="text-center"></Label>
+    
+    <ListView *ngIf="!isLoading" [items]="products" class="list-group">
+        <ng-template let-product="item">
+            <StackLayout (tap)="onProductTap(product)" class="list-group-item p-2">
+                <Label [text]="product.name" class="h3"></Label>
+                <Label [text]="product.description" class="body"></Label>
+                <Label [text]="'$' + product.price" class="h4 text-primary"></Label>
+            </StackLayout>
+        </ng-template>
+    </ListView>
+
+    <Label *ngIf="!isLoading && products.length === 0" 
+           text="No hay productos disponibles" 
+           class="text-center text-muted p-4">
+    </Label>
+</GridLayout>

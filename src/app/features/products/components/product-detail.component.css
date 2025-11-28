@@ -1,0 +1,135 @@
+/* src/app/features/products/components/product-detail.component.css */
+
+/* ESTILOS GENERALES */
+.product-detail-container {
+    padding: 16;
+    background-color: #f8f9fa;
+}
+
+.product-title {
+    font-size: 28;
+    font-weight: bold;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 8;
+}
+
+.platform-badge {
+    font-size: 14;
+    text-align: center;
+    margin-bottom: 20;
+    padding: 4 12;
+    border-radius: 12;
+    font-weight: 500;
+}
+
+/* ESTILOS PARA ANDROID */
+.android .product-detail-container {
+    background-color: #f5f5f5;
+}
+
+.android .platform-badge {
+    background-color: #34a853;
+    color: white;
+}
+
+.android .product-info-card {
+    background-color: #ffffff;
+    padding: 20;
+    margin: 16 0;
+    border-radius: 8;
+    elevation: 3;
+}
+
+.android .info-label {
+    color: #5f6368;
+    font-size: 16;
+    font-weight: 500;
+}
+
+.android .info-value {
+    color: #202124;
+    font-size: 16;
+    text-align: right;
+}
+
+.android .in-stock {
+    color: #34a853;
+    font-weight: bold;
+}
+
+.android .out-of-stock {
+    color: #ea4335;
+    font-weight: bold;
+}
+
+.android .description-section {
+    background-color: #ffffff;
+    padding: 20;
+    margin: 16 0;
+    border-radius: 8;
+    elevation: 3;
+}
+
+.android .description-text {
+    color: #3c4043;
+    font-size: 16;
+    line-height: 24;
+}
+
+/* ESTILOS PARA iOS */
+.ios .product-detail-container {
+    background-color: #efeff4;
+}
+
+.ios .platform-badge {
+    background-color: #007aff;
+    color: white;
+}
+
+.ios .product-info-card {
+    background-color: #ffffff;
+    padding: 20;
+    margin: 16;
+    border-radius: 12;
+    border-width: 1;
+    border-color: #c7c7cc;
+}
+
+.ios .info-label {
+    color: #8e8e93;
+    font-size: 17;
+    font-weight: 400;
+}
+
+.ios .info-value {
+    color: #1c1c1e;
+    font-size: 17;
+    text-align: right;
+    font-weight: 500;
+}
+
+.ios .in-stock {
+    color: #34c759;
+    font-weight: 600;
+}
+
+.ios .out-of-stock {
+    color: #ff3b30;
+    font-weight: 600;
+}
+
+.ios .description-section {
+    background-color: #ffffff;
+    padding: 20;
+    margin: 16;
+    border-radius: 12;
+    border-width: 1;
+    border-color: #c7c7cc;
+}
+
+.ios .description-text {
+    color: #1c1c1e;
+    font-size: 17;
+    line-height: 22;
+}
